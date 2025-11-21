@@ -1,0 +1,87 @@
+# =========================
+# GLOBAL
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+logs/
+*.pid
+
+# =========================
+# PYTHON / FASTAPI BACKEND
+# =========================
+backend/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+backend/**/*.pyd
+backend/venv/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/coverage.xml
+
+# SQLAlchemy compiled
+backend/**/models.cpython-*.pyc
+
+# Virtual environments
+venv/
+.env
+.env.*
+
+# SQLite / MySQL dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.bak
+
+# Uvicorn logs
+uvicorn.log
+uvicorn.error.log
+
+# =========================
+# NODE / FRONTEND VITE
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.vscode/
+frontend/.eslintcache
+
+# Local dev server cache
+frontend/.cache/
+frontend/.parcel-cache/
+
+# ENV files
+frontend/.env
+frontend/.env.*
+frontend/env.local
+
+# =========================
+# EC2 / SYSTEMD / NGINX
+# =========================
+/etc/systemd/system/music-backend.service
+/etc/systemd/system/music-frontend.service
+/etc/nginx/sites-enabled/music.conf
+/var/www/html/
+/var/log/nginx/*
+nginx.conf
+
+# =========================
+# IDE / EDITOR CONFIG
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# JetBrains
+*.iml
+out/
+
+# =========================
+# MISC
+# =========================
+*.tmp
+tmp/
