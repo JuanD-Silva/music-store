@@ -1,4 +1,6 @@
 # backend/tests/conftest.py
+
+
 import sys
 from pathlib import Path
 
@@ -15,10 +17,6 @@ from httpx import AsyncClient, ASGITransport   # 👈 importa ASGITransport
 
 @pytest_asyncio.fixture
 async def async_client():
-    """
-    Cliente HTTP asíncrono reutilizable para todos los tests.
-    Usa ASGITransport porque httpx ya no acepta app= en el constructor.
-    """
     transport = ASGITransport(app=app)  # 👈 aquí conectamos FastAPI
     async with AsyncClient(
         transport=transport,
